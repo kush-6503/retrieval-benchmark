@@ -1,0 +1,19 @@
+query,source_precision,source_recall,extractive_provenance,answer_or_abstain_correct,abstained,latency_ms,source_ids
+How long do I have to request a refund?,0.3333,1.0,True,True,False,0.7,"password,refund,shipping"
+What is the delivery time for standard shipping?,0.3333,1.0,True,True,False,0.55,"hours,refund,shipping"
+How do I reset my password?,0.3333,1.0,True,True,False,0.47,"password,refund,shipping"
+When is live chat support available?,0.3333,1.0,True,True,False,0.5,"cancel,hours,refund"
+How long is the hardware warranty?,0.3333,1.0,True,True,False,0.42,"password,refund,warranty"
+Can I cancel a shipped order?,0.3333,1.0,True,True,False,0.46,"cancel,password,refund"
+Can I exchange my car registration?,1.0,1.0,False,True,True,0.69,
+What is the CEO personal phone number?,0.0,0.0,True,False,False,0.47,"cancel,password,refund"
+Do you provide legal advice?,1.0,1.0,False,True,True,0.83,
+Is your support based in Antarctica?,0.0,0.0,True,False,False,0.72,"cancel,hours,refund"
+Do you sell prescription medicines?,1.0,1.0,False,True,True,0.58,
+Can I buy a spacecraft?,1.0,1.0,False,True,True,0.62,
+Please explain: How long do I have to request a refund?,0.3333,1.0,True,True,False,0.46,"password,refund,shipping"
+Please explain: What is the delivery time for standard shipping?,0.3333,1.0,True,True,False,0.69,"hours,refund,shipping"
+Please explain: How do I reset my password?,0.3333,1.0,True,True,False,1.37,"password,refund,shipping"
+Please explain: When is live chat support available?,0.3333,1.0,True,True,False,0.56,"cancel,hours,refund"
+Please explain: How long is the hardware warranty?,0.3333,1.0,True,True,False,0.45,"password,refund,warranty"
+Please explain: Can I cancel a shipped order?,0.3333,1.0,True,True,False,0.49,"cancel,password,refund"

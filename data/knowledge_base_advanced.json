@@ -1,0 +1,170 @@
+[
+  {
+    "id": "refund",
+    "text": "Refund policy: Customers may request a full refund within 30 days of purchase. After 30 days, purchases are not refundable. Contact support with an order number."
+  },
+  {
+    "id": "shipping",
+    "text": "Shipping policy: Standard shipping takes 5 to 7 business days in the contiguous United States. Expedited shipping takes 2 to 3 business days."
+  },
+  {
+    "id": "password",
+    "text": "Account help: To reset a password, select Forgot password on the login page. Follow the link emailed to the registered email address. Links expire after 30 minutes."
+  },
+  {
+    "id": "hours",
+    "text": "Support hours: Live chat agents are available Monday through Friday from 9 AM to 5 PM Eastern Time. Email requests may be submitted at any time."
+  },
+  {
+    "id": "warranty",
+    "text": "Warranty: Hardware purchases include a one-year limited warranty against manufacturing defects. Accidental damage is not covered."
+  },
+  {
+    "id": "cancel",
+    "text": "Cancellation: Orders can be canceled before shipment. Once shipped, eligible orders must follow the return policy. Contact support with your order number."
+  },
+  {
+    "id": "policy-01",
+    "text": "Knowledge base article 1. Reference code CODE001. The support category is category-1. The response window is 3 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-02",
+    "text": "Knowledge base article 2. Reference code CODE002. The support category is category-2. The response window is 4 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-03",
+    "text": "Knowledge base article 3. Reference code CODE003. The support category is category-3. The response window is 5 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-04",
+    "text": "Knowledge base article 4. Reference code CODE004. The support category is category-4. The response window is 6 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-05",
+    "text": "Knowledge base article 5. Reference code CODE005. The support category is category-5. The response window is 7 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-06",
+    "text": "Knowledge base article 6. Reference code CODE006. The support category is category-6. The response window is 8 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-07",
+    "text": "Knowledge base article 7. Reference code CODE007. The support category is category-7. The response window is 9 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-08",
+    "text": "Knowledge base article 8. Reference code CODE008. The support category is category-8. The response window is 10 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-09",
+    "text": "Knowledge base article 9. Reference code CODE009. The support category is category-9. The response window is 11 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-10",
+    "text": "Knowledge base article 10. Reference code CODE010. The support category is category-10. The response window is 12 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-11",
+    "text": "Knowledge base article 11. Reference code CODE011. The support category is category-11. The response window is 13 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-12",
+    "text": "Knowledge base article 12. Reference code CODE012. The support category is category-12. The response window is 14 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-13",
+    "text": "Knowledge base article 13. Reference code CODE013. The support category is category-13. The response window is 15 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-14",
+    "text": "Knowledge base article 14. Reference code CODE014. The support category is category-14. The response window is 16 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-15",
+    "text": "Knowledge base article 15. Reference code CODE015. The support category is category-15. The response window is 17 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-16",
+    "text": "Knowledge base article 16. Reference code CODE016. The support category is category-16. The response window is 18 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-17",
+    "text": "Knowledge base article 17. Reference code CODE017. The support category is category-17. The response window is 19 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-18",
+    "text": "Knowledge base article 18. Reference code CODE018. The support category is category-18. The response window is 20 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-19",
+    "text": "Knowledge base article 19. Reference code CODE019. The support category is category-19. The response window is 21 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-20",
+    "text": "Knowledge base article 20. Reference code CODE020. The support category is category-20. The response window is 22 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-21",
+    "text": "Knowledge base article 21. Reference code CODE021. The support category is category-21. The response window is 23 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-22",
+    "text": "Knowledge base article 22. Reference code CODE022. The support category is category-22. The response window is 24 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-23",
+    "text": "Knowledge base article 23. Reference code CODE023. The support category is category-23. The response window is 25 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-24",
+    "text": "Knowledge base article 24. Reference code CODE024. The support category is category-24. The response window is 26 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-25",
+    "text": "Knowledge base article 25. Reference code CODE025. The support category is category-25. The response window is 27 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-26",
+    "text": "Knowledge base article 26. Reference code CODE026. The support category is category-26. The response window is 28 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-27",
+    "text": "Knowledge base article 27. Reference code CODE027. The support category is category-27. The response window is 29 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-28",
+    "text": "Knowledge base article 28. Reference code CODE028. The support category is category-28. The response window is 30 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-29",
+    "text": "Knowledge base article 29. Reference code CODE029. The support category is category-29. The response window is 31 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-30",
+    "text": "Knowledge base article 30. Reference code CODE030. The support category is category-30. The response window is 32 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-31",
+    "text": "Knowledge base article 31. Reference code CODE031. The support category is category-31. The response window is 33 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-32",
+    "text": "Knowledge base article 32. Reference code CODE032. The support category is category-32. The response window is 34 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-33",
+    "text": "Knowledge base article 33. Reference code CODE033. The support category is category-33. The response window is 35 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-34",
+    "text": "Knowledge base article 34. Reference code CODE034. The support category is category-34. The response window is 36 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-35",
+    "text": "Knowledge base article 35. Reference code CODE035. The support category is category-35. The response window is 37 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  },
+  {
+    "id": "policy-36",
+    "text": "Knowledge base article 36. Reference code CODE036. The support category is category-36. The response window is 38 calendar days. This article is a synthetic evaluation fixture and not a company policy."
+  }
+]

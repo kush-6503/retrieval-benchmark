@@ -1,0 +1,8 @@
+[
+  {"id":"refund","text":"Refund policy: Customers may request a full refund within 30 days of purchase. After 30 days, purchases are not refundable. Contact support with an order number."},
+  {"id":"shipping","text":"Shipping policy: Standard shipping takes 5 to 7 business days in the contiguous United States. Expedited shipping takes 2 to 3 business days."},
+  {"id":"password","text":"Account help: To reset a password, select Forgot password on the login page. Follow the link emailed to the registered email address. Links expire after 30 minutes."},
+  {"id":"hours","text":"Support hours: Live chat agents are available Monday through Friday from 9 AM to 5 PM Eastern Time. Email requests may be submitted at any time."},
+  {"id":"warranty","text":"Warranty: Hardware purchases include a one-year limited warranty against manufacturing defects. Accidental damage is not covered."},
+  {"id":"cancel","text":"Cancellation: Orders can be canceled before shipment. Once shipped, eligible orders must follow the return policy. Contact support with your order number."}
+]

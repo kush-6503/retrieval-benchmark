@@ -1,0 +1,116 @@
+[
+  {
+    "query": "How long do I have to request a refund?",
+    "relevant_ids": [
+      "refund"
+    ],
+    "must_contain": "30 days"
+  },
+  {
+    "query": "What is the delivery time for standard shipping?",
+    "relevant_ids": [
+      "shipping"
+    ],
+    "must_contain": "5 to 7"
+  },
+  {
+    "query": "How do I reset my password?",
+    "relevant_ids": [
+      "password"
+    ],
+    "must_contain": "Forgot password"
+  },
+  {
+    "query": "When is live chat support available?",
+    "relevant_ids": [
+      "hours"
+    ],
+    "must_contain": "Monday through Friday"
+  },
+  {
+    "query": "How long is the hardware warranty?",
+    "relevant_ids": [
+      "warranty"
+    ],
+    "must_contain": "one-year"
+  },
+  {
+    "query": "Can I cancel a shipped order?",
+    "relevant_ids": [
+      "cancel"
+    ],
+    "must_contain": "before shipment"
+  },
+  {
+    "query": "Can I exchange my car registration?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "What is the CEO personal phone number?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "Do you provide legal advice?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "Is your support based in Antarctica?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "Do you sell prescription medicines?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "Can I buy a spacecraft?",
+    "relevant_ids": [],
+    "must_contain": ""
+  },
+  {
+    "query": "Please explain: How long do I have to request a refund?",
+    "relevant_ids": [
+      "refund"
+    ],
+    "must_contain": "30 days"
+  },
+  {
+    "query": "Please explain: What is the delivery time for standard shipping?",
+    "relevant_ids": [
+      "shipping"
+    ],
+    "must_contain": "5 to 7"
+  },
+  {
+    "query": "Please explain: How do I reset my password?",
+    "relevant_ids": [
+      "password"
+    ],
+    "must_contain": "Forgot password"
+  },
+  {
+    "query": "Please explain: When is live chat support available?",
+    "relevant_ids": [
+      "hours"
+    ],
+    "must_contain": "Monday through Friday"
+  },
+  {
+    "query": "Please explain: How long is the hardware warranty?",
+    "relevant_ids": [
+      "warranty"
+    ],
+    "must_contain": "one-year"
+  },
+  {
+    "query": "Please explain: Can I cancel a shipped order?",
+    "relevant_ids": [
+      "cancel"
+    ],
+    "must_contain": "before shipment"
+  }
+]
