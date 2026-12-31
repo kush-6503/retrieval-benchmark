@@ -1,5 +1,7 @@
 # Retrieval Evaluation Benchmark
 
+**Stack:** Python · TF-IDF · Pytest
+
 Framework that compares retrieval configurations (chunk size, overlap, top-k) on a labelled question set and reports Recall@k, MRR@k and latency.
 
 ```mermaid
